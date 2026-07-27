@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Focus Lock</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app__header">
+      <div class="brand">
+        <span class="brand__ring"></span>
+        <span class="brand__name">Focus Lock</span>
+      </div>
+      <label class="switch" title="Toggle focus mode">
+        <input type="checkbox" id="focusToggle" />
+        <span class="switch__track"><span class="switch__thumb"></span></span>
+      </label>
+    </header>
+
+    <p class="status" id="statusLine">Focus mode is off — nothing is blocked.</p>
+
+    <section class="list-section">
+      <div class="list-section__head">
+        <h2>Blocked sites</h2>
+        <span class="count" id="domainCount">0</span>
+      </div>
+
+      <ul class="domain-list" id="domainList"></ul>
+
+      <form id="addForm" class="add-form">
+        <input
+          type="text"
+          id="domainInput"
+          placeholder="e.g. youtube.com"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button type="submit">Add</button>
+      </form>
+    </section>
+
+    <footer class="app__footer">
+      Opens today's day planner in Notepad the first time a site is blocked.
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

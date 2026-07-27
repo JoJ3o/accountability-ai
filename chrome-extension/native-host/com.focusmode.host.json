@@ -1,0 +1,9 @@
+{
+  "name": "com.focusmode.host",
+  "description": "Opens today's day planner note in Notepad when Focus Lock blocks a site.",
+  "path": "E:\\Repositories\\accountability-ai\\chrome-extension\\native-host\\host.bat",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://ldajbkpopbgnjaondmbikbmiggegcjeg/"
+  ]
+}
